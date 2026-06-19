@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="mainWidow">
+        <div class="iconContainer">
+            <div class="icon" data-window="minesweeperWindow">
+                <div class="iconImg">💣</div>
+                <p class="iconName">Minesweeper</p>
+            </div>
+            <div class="icon" data-window="leaderboardWindow">
+                <div class="iconImg">🏆</div>
+                <p class="iconName">Leaderboard</p>
+            </div>
+            <div class="icon" data-window="settingsWindow">
+                <div class="iconImg">⚙️</div>
+                <p class="iconName">Settings</p>
+            </div>
+            <div class="icon" data-window="helpWindow">
+                <div class="iconImg">❓</div>
+                <p class="iconName">Help/ About</p>
+            </div>
+        </div>
+
+        <div class="window minesweeper-window" id="minesweeperWindow">
+            <div class="titleBar">
+                <span>💣 Minesweeper</span>
+                <div class="windowBtns">
+                    <button>_</button>
+                    <button>□</button>
+                    <button class="closeBtn">✕</button>
+                </div>
+            </div>
+
+            <div class="menuBar">
+                <span>Game</span>
+                <span>Help</span>
+            </div>
+
+            <div class="toolbar">
+                <select id="difficulty">
+                    <option>Easy 9x9/10</option>
+                    <option>Medium 16x16/40</option>
+                    <option>Hard 30x16/99</option>
+                </select>
+
+                <button id="resetBtn">Reset</button>
+                <button id="newBtn">New</button>
+            </div>
+
+            <div class="hud">
+                <div class="counter mineCounter">010</div>
+                <button class="face">🙂</button>
+                <div class="counter timer">000</div>
+            </div>
+
+            <div class="board">
+                <!-- Generateing cells using JS -->
+            </div>
+        </div>
+
+        <div class="window leaderboard-window hidden" id="leaderboardWindow">
+
+            <div class="titleBar">
+                <span>🏆 Leaderboard</span>
+                <div class="windowBtns">
+                    <button>_</button>
+                    <button>□</button>
+                    <button class="closeBtn">✕</button>
+                </div>
+            </div>
+
+            <div class="content">
+
+                <div class="tabs">
+                    <button class="active">Easy</button>
+                    <button>Medium</button>
+                    <button>Hard</button>
+                    <button>Custom</button>
+                </div>
+
+                <table class="leaderboardTable">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Time</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody class="leaderboardBody">
+                    </tbody>
+                </table>
+
+                <button id="clearLeaderboardBtn">
+                    Clear Leaderboard
+                </button>
+
+            </div>
+        </div>
+
+        <div class="window settings-window hidden" id="settingsWindow">
+
+            <div class="titleBar">
+                <span>⚙ Settings</span>
+                <div class="windowBtns">
+                    <button>_</button>
+                    <button>□</button>
+                    <button class="closeBtn">✕</button>
+                </div>
+            </div>
+
+            <div class="content">
+
+                <fieldset>
+                    <legend>Board Theme</legend>
+
+                    <label>
+                        <input type="radio" name="theme" checked>
+                        Classic Grey
+                    </label>
+
+                    <label>
+                        <input type="radio" name="theme">
+                        High Contrast
+                    </label>
+
+                </fieldset>
+
+            </div>
+        </div>
+
+        <div class="window help-window hidden" id="helpWindow">
+
+            <div class="titleBar">
+                <span>❓ Help</span>
+                <div class="windowBtns">
+                    <button>_</button>
+                    <button>□</button>
+                    <button class="closeBtn">✕</button>
+                </div>
+            </div>
+
+            <div class="content helpContent">
+                <h3>Minesweeper</h3>
+                <p>Left click reveals a cell.</p>
+                <p>Right click cycles: Blank → 🚩 → ❓</p>
+                <p>Reveal all safe cells to win.</p>
+                <p>Double-click a revealed number to reveal nearby cells when enough flags are placed.</p>
+            </div>
+        </div>
+    </div>
+    <div class="taskbar">
+        <div class="taskbarLabel">📁 Program Manager</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
